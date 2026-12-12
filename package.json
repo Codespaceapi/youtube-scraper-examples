@@ -1,0 +1,10 @@
+{
+  "name": "youtube-scraper-examples",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js examples for YouTube scraper Actors on Apify",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "dependencies": { "apify-client": "^2.9.0" }
+}
