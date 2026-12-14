@@ -39,6 +39,7 @@ Get your token at https://console.apify.com/settings/integrations (free account)
 | Get the comments of a whole channel | `python/11_whole_channel_comments.py` |
 | Retry the videos YouTube blocked | `python/12_retry_blocked.py` |
 | Call one HTTP request from an app or agent | `python/13_live_api.py`, `curl/live-api.sh` |
+| Make a weekly Markdown report of a channel | `python/14_weekly_channel_report.py` |
 | Know the bill before you run | `python/cost_estimator.py` |
 
 Node.js: `node/01_video_details.mjs`, `node/02_transcript.mjs`, `node/03_comments.mjs`, `node/04_live_api.mjs` (`npm install` first).
